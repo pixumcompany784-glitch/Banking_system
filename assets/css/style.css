@@ -1,0 +1,370 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #14532d, #166534);
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: #bfdbfe;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.navbar .brand {
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    color: #f8fafc;
+}
+
+.navbar .nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar .nav-links a:hover {
+    color: #dbeafe;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.container.wide {
+    align-items: stretch;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.container.dashboard {
+    align-items: stretch;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 40px;
+}
+
+.page-header {
+    margin-bottom: 24px;
+}
+
+.page-header h2 {
+    text-align: left;
+    margin: 0 0 6px 0;
+    font-size: 24px;
+}
+
+.page-header p {
+    margin: 0;
+    opacity: 0.85;
+}
+
+.stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    padding: 20px 24px;
+    min-width: 170px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.stat-value {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 12px;
+    opacity: 0.85;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.quick-actions .btn {
+    width: auto;
+    padding: 12px 20px;
+}
+
+.site-footer {
+    margin-top: auto;
+    padding: 18px 20px;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.75;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    opacity: 0.9;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.feature-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 24px 0 40px 0;
+    max-width: 800px;
+}
+
+.feature-pill {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+.portal-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 800px;
+}
+
+.portal-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 320px;
+    text-align: center;
+}
+
+.portal-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.portal-card p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+    min-height: 44px;
+}
+
+.portal-card .btn {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.portal-card .btn-secondary {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.portal-card .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 360px;
+    margin: auto;
+}
+
+body.center-page {
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    margin-top: 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button, .btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #22c55e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    background: #16a34a;
+}
+
+.btn-danger {
+    background: #dc2626;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+.btn-disabled {
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(248, 250, 252, 0.6);
+    cursor: not-allowed;
+}
+
+.btn-disabled:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.alert {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.alert-error {
+    color: #fecaca;
+    background: rgba(127, 29, 29, 0.4);
+}
+
+.alert-success {
+    color: #134e4a;
+    background: rgba(167, 243, 208, 0.6);
+}
+
+.footer-link {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #bfdbfe;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #dbeafe;
+}
+
+
+.actions {
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.actions a {
+    text-decoration: none;
+    font-weight: bold;
+    background: #22c55e;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+.actions a:hover {
+    background: #16a34a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+th {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+td a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+td a:hover {
+    color: #dbeafe;
+}
